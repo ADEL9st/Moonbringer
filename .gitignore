@@ -1,0 +1,37 @@
+# Secrets & environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Python / virtualenvs
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Model weights & archives
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.zip
+
+# Training datasets, checkpoints & raw dumps (kept local)
+Eldrade/
+Dracaene/
+Lindverne/
+raw/
+checkpoints/
+final/
+unseen_cybersec_reasoning.jsonl
+eval/*.jsonl
+eval/cyberseceval/
+eval/qwovadis/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
